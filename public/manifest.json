@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "SuperTrend Bot Bybit",
+  "version": "1.0.0",
+  "description": "Bot de trading SuperTrend para Bybit Spot con IA",
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": "icon.png"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "unlimitedStorage"
+  ],
+  "host_permissions": [
+    "https://api.bybit.com/*",
+    "https://api-testnet.bybit.com/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
